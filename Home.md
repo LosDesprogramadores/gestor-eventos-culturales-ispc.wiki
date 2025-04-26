@@ -7,7 +7,7 @@ Este proyecto es una plataforma de gestión de eventos culturales desarrollada e
 
 # **Registro y Novedades del equipo**
 ## Equipo
-| Nombre y Apellido         | GitHub           | Rol                     |
+| Nombre y Apellido         | Git          | Rol                     |
 |--------------------------|------------------|-------------------------|
 | Moreno Juan Ignacio       | Monky033         | Scrum Master / Desarrollador |
 | Martín Julio César        | JulioMartin12     | Scrum Master  |
