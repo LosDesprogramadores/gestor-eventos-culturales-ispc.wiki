@@ -5,12 +5,12 @@ _**Welcome to the gestor-eventos-culturales-ispc wiki!**_
 ## Equipo
 | Nombre y Apellido         | GitHub           | Rol                     |
 |--------------------------|------------------|-------------------------|
-| Moreno Juan Ignacio       | Monky033         | Scrum Master / Developer |
-| Martín Julio César        | JulioMartin447     | Scrum Master             |
-| Marini Alan Darel         | AlandMarini      | Developer               |
-| Tomás Monton            | Tmonton          | Developer               |
-| Apellidos y Nombres completos | Email            | Scrum Master/Developer   |
-| Apellidos y Nombres completos | Email            | Scrum Master/Developer   |
+| Moreno Juan Ignacio       | Monky033         | Scrum Master / Desarrollador |
+| Martín Julio César        | JulioMartin12     | Scrum Master  |
+| Marini Alan Darel         | AlandMarini      | Desarrollador               |
+| Tomás Monton            | TMonton          | Desarrollador               |
+| Portillo Marcelo Martin | mapolab            | Desarrollador   |
+| Huk Romina Vanesa | RoHu17         | Desarrollador   |
 
 
 # Documento IEEE830
