@@ -6,6 +6,9 @@ _**Welcome to the gestor-eventos-culturales-ispc wiki!**_
 Este proyecto es una plataforma de gestión de eventos culturales desarrollada en el marco del ISPC, cuyo objetivo principal es organizar actividades culturales y gestionar la inscripción de participantes de forma eficiente y centralizada.
 
 # **Registro y Novedades del equipo**
+
+!Sin novedades!
+
 ## Equipo
 | Nombre y Apellido         | Git          | Rol                     |
 |--------------------------|------------------|-------------------------|
