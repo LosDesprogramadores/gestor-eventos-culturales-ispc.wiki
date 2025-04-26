@@ -4,7 +4,7 @@ Welcome to the gestor-eventos-culturales-ispc wiki!
 ## Equipo
 
 
-# ** Documento IEEE830**
+# Documento IEEE830
 ## [Archivo de la plantilla ](https://docs.google.com/document/d/1aGZI5mgbCaSQUiaxy3dUhAw-kr4aAhQT2__Xw3sPeRw/edit?tab=t.0#heading=h.y12afue7krhc)
 
 # **Plantilla de Historias de Usuario**
