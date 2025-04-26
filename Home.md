@@ -14,7 +14,7 @@ Este proyecto es una plataforma de gestión de eventos culturales desarrollada e
 | Marini Alan Darel         | AlandMarini      | Desarrollador               |
 | Tomás Monton            | TMonton          | Desarrollador               |
 | Portillo Marcelo Martin | mapolab            | Desarrollador   |
-| Huk Romina Vanesa | RoHu17         | Desarrollador   |
+| Huk Romina Vanesa | Romina Huk         | Desarrollador   |
 
 
 # Documento IEEE830
