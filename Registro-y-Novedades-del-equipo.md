@@ -1,4 +1,4 @@
-Participación en la etapa inicial del proyecto
+## Participación en la etapa inicial del proyecto
 * Moreno Juan Ignacio:
    Participé en la organización del trabajo, elaboración de historias de usuario, y definí parte de los requisitos funcionales para el sistema. También colaboré en el trabajo con el Documento IEEE 830 y la Plantilla de Historias de Usuario.
 
