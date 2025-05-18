@@ -10,7 +10,7 @@
 
 ### Documentación
 
-* [Plantilla de Historias de Usuario](Plantilla-de-Historias-de-Usuario)
+* [Plantilla de Historias de Usuario y Criterios de Aceptación](Plantilla-de-Historias-de-Usuario)
 * [Documento IEEE830](Documento-IEEE830)
 * [Documento FullStack](Documento-FullStack)
 * [Documento al Sistema de BRANCHING](https://docs.google.com/document/d/1cgx2FdmPZhAnAY_hD2D8Yo9cYXrAaTJoYvzRMMDb-SY/edit?usp=sharing)
