@@ -21,7 +21,6 @@ Resumen común:
 En esta fase inicial, todos colaboramos en la creación de historias de usuario y la definición de requisitos funcionales del sistema, utilizando la Plantilla de Historias de Usuario y el Documento IEEE 830 para organizar y estructurar el trabajo. Además, Tomás creó la wiki del proyecto para centralizar toda la información relevante.
 
 
-##################################################################################################################################################################################################################################################################################################################
 
 ## NOVEDADES EVIDENCIA 2. PRIMER SPRINT.
 
