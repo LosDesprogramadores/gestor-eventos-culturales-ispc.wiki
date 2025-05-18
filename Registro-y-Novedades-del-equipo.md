@@ -19,3 +19,72 @@ Participación en la etapa inicial del proyecto
 
 Resumen común:
 En esta fase inicial, todos colaboramos en la creación de historias de usuario y la definición de requisitos funcionales del sistema, utilizando la Plantilla de Historias de Usuario y el Documento IEEE 830 para organizar y estructurar el trabajo. Además, Tomás creó la wiki del proyecto para centralizar toda la información relevante.
+
+
+##################################################################################################################################################################################################################################################################################################################
+
+NOVEDADES EVIDENCIA 2. PRIMER SPRINT.
+
+
+* Huk Romina Vanesa:
+
+Durante el Sprint 1 de este proyecto se realizó un trabajo colaborativo con una adecuada división de tareas. Se trabajó de manera constante y se destacó la comunicación fluida del equipo, así como la realización de reuniones diarias que permitieron cumplir con los objetivos propuestos.
+
+En lo personal, trabajé en el desarrollo del formulario de contacto utilizando HTML estático y CSS. Esta tarea no presentó mayores dificultades debido a mis conocimientos previos en estas tecnologías. Además, participé en la identificación de las tablas, sus atributos y relaciones para el diseño de la base de datos. Esta actividad se complementó con una puesta en común, donde expusimos de forma oral las diferentes posibilidades y definimos una estructura consensuada.
+
+También se realizó una revisión general del código para ajustarlo a las buenas prácticas y normas de HTML5.
+
+Una de las dificultades que enfrenté fue la implementación del flujo de trabajo con Git (GitFlow). Sin embargo, gracias al acompañamiento y explicaciones del equipo, logré comprender el proceso y continuar con el desarrollo de forma adecuada.
+
+* Moreno Juan Ignacio:
+
+Para este trabajo, lo primero que hice fue traer el repositorio desde GitHub. Me costó un poco al principio porque no tenía muy claro el tema ya que hace mucho no lo hacia, pero un compañero me ayudó con los comandos y también a crear mi propia rama para poder trabajar sin problemas.
+
+Después de eso, trabajé en el desarrollo del panel de usuario y panel de datos. Armé toda la estructura HTML, pensando en que se vea como lo diseñamos simulando a lo que va a ser. Me enfoqué en que sea todo visual, sin lógica funcional, así que usé solo HTML y CSS. Al principio se me complicó un poco separar bien el diseño en el archivo style.css, pero con práctica y prueba y error, logré dejarlo ordenado y que se vea bien.
+
+La parte del diseño la hice tratando de mantener el mismo estilo que tenía el resto del proyecto. Agregué botones, contenedores, títulos, y me aseguré de que todo esté centrado y con un estilo prolijo.
+
+La parte de la creación de las tablas con los atributos, que hicimos junto al grupo que se encargaba del backend. Eso lo hicimos en conjunto para que todo coincida bien después.
+
+En general, estoy conforme con el resultado porque fui resolviendo los problemas por mi cuenta y aprendí bastante en el proceso con el apoyo del equipo.
+
+
+* Tomás Monton: 
+
+Durante el sprint 1 y de manera colaborativa, dividimos las tareas, quedándome asignada la responsabilidad de en la issue #13 desarrollar el formulario de registro de nuevo usuario, aplicando los estilos basándose en los del sistema.
+También con la issue #25 diseñando e integrando el pie de página (Footer), con enlaces de dos páginas y redes sociales.
+Por medio de la issue #51 se estableció un detalle de evento de manera basica por el momento y fija, con el objetivo de poder agregarle funcionalidades nuevas a futuro.
+Por último, implementamos el mismo color de las tarjetas del index en las tarjetas de detalle del evento.
+Para agregar tuve en cuenta en mis commits la estandarización propuesta por el scrum master (Conventional Commits), fusionando los cambios de mi rama a la de desarrollo y subiéndolos al remoto, documentando de manera clara en los Pull Requests.
+
+
+* Portillo Marcelo Martin:
+
+En el sprint 1, las tareas se dividieron de forma equitativa y, gracias a una comunicación fluida en el equipo, pudimos avanzar sin mayores dificultades.
+
+A mí me asignaron las tareas de crear las páginas “Quiénes somos” (#73), usando HTML5 y CSS3, y revisar el footer (#71), asegurándome de que cumpliera con los estándares W3C.
+
+Además, participé en las tareas del equipo backend, donde definimos las tablas (#40), las relaciones entre ellas (#43), los atributos (#46) y el modelo de la base de datos (#20). Estas definiciones se hicieron en base a reuniones con mis compañeros, tomando en cuenta la normalización para construir el DER.
+
+Por último, subimos todo al repositorio siguiendo la estandarización acordada con la tarea de “conventional commit”
+
+
+* Alan Marini: 
+
+Durante el desarrollo del proyecto participé activamente en la construcción de la interfaz del sistema. Me encargué de maquetar el encabezado (header) y su menú de navegación usando HTML y CSS, asegurándome de que se integrara bien y funcionara correctamente en todas las pestañas, aplicando los estilos predefinidos en tipografía y colores para mantener la coherencia visual.`
+
+También desarrollé el panel de inicio de sesión (login) haciendo algunos ajustes de diseño para que todo quedara más pulido. Subí los avances y actualizaciones a la rama principal (main) del repositorio.`
+
+Además, mantuve comunicación constante con el equipo, colaborando en la coordinación del trabajo y apoyando cuando surgieron problemas técnicos con la subida de cambios de algunos integrantes.
+
+
+* Julio Martin:
+
+En este primer sprint del proyecto del Gestor de Eventos culturales, trabajé en la estructura de maquetado, principalmente en las carpetas, el main y el body, sentando las bases para el desarrollo de la página.
+
+Además, coordiné al equipo como scrum master, organizando las reuniones para planear las tareas, discutir las issues y estimar tiempos, lo que ayudó a mantener el trabajo ordenado desde el inicio.
+
+Me encargué también de crear las issues, las historias de usuario y el tablero kanban para facilitar el seguimiento y la organización del equipo.
+
+Por otro lado, me enfoqué en el contenido de la página de inicio, donde se mostrarán los eventos culturales, asegurando que la información principal estuviera bien presentada desde este primer avance.
+
