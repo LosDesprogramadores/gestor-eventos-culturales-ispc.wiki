@@ -12,5 +12,5 @@
 
 * [Plantilla de Historias de Usuario](Plantilla-de-Historias-de-Usuario)
 * [Documento IEEE830](Documento-IEEE830)
-* [Documento FullStack](https://docs.google.com/document/d/1s4MLw90Lbhd5DlbI1rBfb07hewqon1sA/edit?usp=sharing)
+* [Documento FullStack](Documento-FullStack)
 
