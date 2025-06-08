@@ -87,3 +87,19 @@ Me encargué también de crear las issues, las historias de usuario y el tablero
 
 Por otro lado, me enfoqué en el contenido de la página de inicio, donde se mostrarán los eventos culturales, asegurando que la información principal estuviera bien presentada desde este primer avance.
 
+## NOVEDADES EVIDENCIA 3. Segundo SPRINT.
+
+
+* Moreno Juan Ignacio:
+
+En esta segunda parte del desarrollo,  fue más fluido y liviano. A diferencia de la etapa anterior, ya tenía una base más sólida en lo que se venia y eso me ayudó a encarar las tareas con mayor seguridad.lo que me hizo llegarbien con los tiempos, lo cual me permitió organizarme mejor y trabajar con menos presión.
+
+Aproveché esta etapa para investigar más sobre Bootstrap, ya que quería aplicarlo de la mejor forma. Gran parte de los elementos que agregué los aprendí investigando por mi cuenta, leyendo documentación oficial y probando ejemplos que encontraba en internet o video.
+
+Aplicar Bootstrap me hizo entender otras formas de trabajar mas rapida y sencilla , especialmente con las grillas y los componentes como botones, tarjetas y contenedores. Eso me ayudó a mantener una estética uniforme con el resto del sitio y a centrarme más en detalles de diseño sin tener que escribir tanto código desde cero.
+
+* Tomás Monton: 
+
+Para el sprint 2 me encargué de cumplir con el goal del proyecto enfocandome en las tareas que se me asignaron, cumpliendo así con el desarrollo de la web responsive aplicando bootstrap en las tareas de agregar responsive al footer, al registro de nuevo usuario y al detalle de evento. Por otro lado desempeñe la tarea de crear el portafolio personal aplicando bootstrap y un estilo personal a la web. Aprendí del desarrollo de este framework. Ayude con la organización y actualización de los entregables, y de las nodedades del equipo con lo que cada uno hizo. 
+
+Tuve un problema al tocar la main que tuve que revertir, fue por un error de distracción :), me encargué de revisar que las paginas cumplan con el goal y de ver si modificaba algunas imagenes y reorganizaba algun que otro código. 
