@@ -103,3 +103,11 @@ Aplicar Bootstrap me hizo entender otras formas de trabajar mas rapida y sencill
 Para el sprint 2 me encargué de cumplir con el goal del proyecto enfocandome en las tareas que se me asignaron, cumpliendo así con el desarrollo de la web responsive aplicando bootstrap en las tareas de agregar responsive al footer, al registro de nuevo usuario y al detalle de evento. Por otro lado desempeñe la tarea de crear el portafolio personal aplicando bootstrap y un estilo personal a la web. Aprendí del desarrollo de este framework. Ayude con la organización y actualización de los entregables, y de las nodedades del equipo con lo que cada uno hizo. 
 
 Tuve un problema al tocar la main que tuve que revertir, fue por un error de distracción :), me encargué de revisar que las paginas cumplan con el goal y de ver si modificaba algunas imagenes y reorganizaba algun que otro código. 
+
+* Huk Romina Vanesa:
+
+En esta etapa del proyecto se realizó la integración de Bootstrap en las páginas que veníamos desarrollando. En mi caso particular, trabajé sobre el formulario de contacto, asegurando que mantuviera la coherencia estética con el resto de las pantallas del sitio. Además, se corrigieron diversos errores señalados por el docente, con el objetivo de mejorar la calidad y presentación general del proyecto.
+
+Otra tarea importante fue la creación del portfolio personal de cada integrante del grupo. Este fue un desafío, ya que implicó encontrar la forma adecuada de plasmar nuestros objetivos y presentar nuestras habilidades de forma clara y atractiva.
+
+Cabe mencionar que, en algunos momentos, tuve ciertas dificultades al combinar CSS personalizado con las clases de Bootstrap, pero con práctica y revisión pude superarlas y cumplir con los requerimientos propuestos.
