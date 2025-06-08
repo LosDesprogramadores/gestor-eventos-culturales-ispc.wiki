@@ -122,3 +122,6 @@ Afortunadamente, como trabajamos de manera organizada, cada uno se encarga de un
 
 Me encargue de la organización del desarrollo del sprint 2 asignandoles las tareas correspondientes a los integrantes del equipo, llevé a cabo las ceremonias en el sprint para que podamos hacerlas correctamente, Documente dichas ceremonias y fueron agregadas en una página de la wiki, por otro lado aplique bootstrap al body del index para que pueda quedar responsive y se adapte a cualquier dispositivo. Desarrolle el diagrama de clases utilizando la herramienta de draw.io.
 
+*Portillo Marcelo Martin:
+
+Me encargué de desarrollar la página de quienes somos agregando un diseño responsive utilizando la herramienta de bootstrap eso para el fronted, ayude en la creación del diagrama de clases, definiendo relaciones, atributos, métodos y nombres de las clases. 
