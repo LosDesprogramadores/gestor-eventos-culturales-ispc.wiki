@@ -117,3 +117,8 @@ Cabe mencionar que, en algunos momentos, tuve ciertas dificultades al combinar C
 Durante este sprint, estuve trabajando en el navbar, donde implementé Bootstrap para las barras de navegación. Tuve varios inconvenientes al realizar la transición de CSS puro a Bootstrap hasta lograr que todo quedara correctamente alineado. Una vez resuelto, me dediqué a realizar los cambios en todas las páginas y asegurarme de que todo fuera responsivo y sin conflictos.
 
 Afortunadamente, como trabajamos de manera organizada, cada uno se encarga de una sección o página específica, lo que evitó conflictos al subir nuestros cambios. La buena comunicación a través de WhatsApp y Discord también fue clave para mantener todo en orden.
+
+* Julio Martin:
+
+Me encargue de la organización del desarrollo del sprint 2 asignandoles las tareas correspondientes a los integrantes del equipo, llevé a cabo las ceremonias en el sprint para que podamos hacerlas correctamente, Documente dichas ceremonias y fueron agregadas en una página de la wiki, por otro lado aplique bootstrap al body del index para que pueda quedar responsive y se adapte a cualquier dispositivo. Desarrolle el diagrama de clases utilizando la herramienta de draw.io.
+
