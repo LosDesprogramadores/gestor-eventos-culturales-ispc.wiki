@@ -111,3 +111,9 @@ En esta etapa del proyecto se realizó la integración de Bootstrap en las pági
 Otra tarea importante fue la creación del portfolio personal de cada integrante del grupo. Este fue un desafío, ya que implicó encontrar la forma adecuada de plasmar nuestros objetivos y presentar nuestras habilidades de forma clara y atractiva.
 
 Cabe mencionar que, en algunos momentos, tuve ciertas dificultades al combinar CSS personalizado con las clases de Bootstrap, pero con práctica y revisión pude superarlas y cumplir con los requerimientos propuestos.
+
+* Alan Marini: 
+
+Durante este sprint, estuve trabajando en el navbar, donde implementé Bootstrap para las barras de navegación. Tuve varios inconvenientes al realizar la transición de CSS puro a Bootstrap hasta lograr que todo quedara correctamente alineado. Una vez resuelto, me dediqué a realizar los cambios en todas las páginas y asegurarme de que todo fuera responsivo y sin conflictos.
+
+Afortunadamente, como trabajamos de manera organizada, cada uno se encarga de una sección o página específica, lo que evitó conflictos al subir nuestros cambios. La buena comunicación a través de WhatsApp y Discord también fue clave para mantener todo en orden.
