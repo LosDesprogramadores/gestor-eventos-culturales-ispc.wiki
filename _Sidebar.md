@@ -16,3 +16,4 @@
 * [Documento al Sistema de BRANCHING](https://docs.google.com/document/d/1cgx2FdmPZhAnAY_hD2D8Yo9cYXrAaTJoYvzRMMDb-SY/edit?usp=sharing)
 * [Documento de Definición del Done](https://docs.google.com/document/d/1tghBnIu9vK4OEnaTXSyaLk9Zgv3lDkFR36KztSQYt6k/edit?usp=sharing)
 * [Diagrama DER - gestion de eventos culturales](https://docs.google.com/document/d/1tSpfdvsbpy7yZjEkDjDoAjaDMcK6etV8yvAOCCGgcuw/edit?usp=sharing)
+* [Documentacion de ceremonias](Documentacion-de-ceremonias)
