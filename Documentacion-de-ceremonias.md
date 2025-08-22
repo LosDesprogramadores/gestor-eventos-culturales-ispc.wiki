@@ -7,3 +7,9 @@
 ## [Restrospective](https://drive.google.com/file/d/1G_BN30G6Dld037KYDHboiS4vcEJOCP4P/view?usp=drive_link)
 
 **Sprint 3**
+
+## [Planning]
+
+## [Daily](https://docs.google.com/document/d/1ZUI7KjKP6c9Bv2BTuT_cmbabO6ovwW2iozB3hJmk90Y/edit?usp=sharing)
+
+## [Restrospective]
