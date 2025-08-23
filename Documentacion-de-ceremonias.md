@@ -12,4 +12,4 @@
 
 ## [Daily](https://docs.google.com/document/d/1ZUI7KjKP6c9Bv2BTuT_cmbabO6ovwW2iozB3hJmk90Y/edit?usp=sharing)
 
-## [Restrospective]
+## [Restrospective](https://drive.google.com/file/d/1jsDs3xyMbyCZV8Fq6F9EDIG7FCGqaau0/view?usp=drive_link)
