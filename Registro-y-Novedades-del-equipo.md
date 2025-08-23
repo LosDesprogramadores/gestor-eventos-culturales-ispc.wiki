@@ -139,6 +139,7 @@ En el desarrollo del sprint 3 mi rol fue crear uno de los componentes compartido
 En este sprint estuve trabajando en el login del gestor de eventos culturales. Armé el formulario y cree el componente de Inicio Sesión, para que los usuarios puedan iniciar sesión con email y contraseña, y agregué validación en tiempo real usando Angular y Reactive Forms, así los campos muestran mensajes de error si están vacíos o no cumplen las reglas (como email inválido o contraseña menor a 8 caracteres).
 
 ●	Julio Martin:
+
 ●	Portillo Marcelo Martin:
 
 ●	Huk Romina Vanesa:
