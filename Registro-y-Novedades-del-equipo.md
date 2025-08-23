@@ -125,3 +125,22 @@ Me encargue de la organización del desarrollo del sprint 2 asignandoles las tar
 * Portillo Marcelo Martin:
 
 Me encargué de desarrollar la página de quienes somos agregando un diseño responsive utilizando la herramienta de bootstrap eso para el fronted, ayude en la creación del diagrama de clases, definiendo relaciones, atributos, métodos y nombres de las clases. 
+
+## NOVEDADES EVIDENCIA 4. Tercer SPRINT.
+
+●	Moreno Juan Ignacio:
+En este sprint avancé con la creación del componente PanelUsuario , donde armé la vista con su HTML y CSS, integrando fuentes personalizadas . También configuré las rutas en app.routes.ts para que el panel se acceda correctamente como panel-usuario, junto con el resto de las secciones de la app. Además, trabajé en los estilos del componente Contacto, mejorando la presentación del formulario y unificando la tipografía y diseño con todo el proyecto.
+
+●	Tomás Monton:
+
+En el desarrollo del sprint 3 mi rol fue crear uno de los componentes compartidos como el footer, agregarle su HTML y su estilo, de esta manera se utilizó el selector del componente en todas las vistas y la página principal. Seguido se me había asignado crear el componente de la página registro nuevo usuario, la estructura HTML y su CSS, sistema de ruteo y las validaciones del formulario. Le asigné etiquetas a las issues de las historias de usuario y mantuve el funcionamiento del kanban pasando los estados de las tareas que se me asignaron. Ayudé con la organización de los entregables, la actualización de los archivos, las novedades y la wiki. Me tocó documentar la retrospective.
+
+●	Alan Marini:
+En este sprint estuve trabajando en el login del gestor de eventos culturales. Armé el formulario y cree el componente de Inicio Sesión, para que los usuarios puedan iniciar sesión con email y contraseña, y agregué validación en tiempo real usando Angular y Reactive Forms, así los campos muestran mensajes de error si están vacíos o no cumplen las reglas (como email inválido o contraseña menor a 8 caracteres).
+
+●	Julio Martin:
+●	Portillo Marcelo Martin:
+
+●	Huk Romina Vanesa:
+La integrante Romina Huk (Desarrolladora) no continúa en el proyecto.
+
