@@ -1,6 +1,7 @@
 ## NOVEDADES EVIDENCIA 4. Tercer SPRINT.
 
 ●	Moreno Juan Ignacio:
+
 En este sprint avancé con la creación del componente PanelUsuario , donde armé la vista con su HTML y CSS, integrando fuentes personalizadas . También configuré las rutas en app.routes.ts para que el panel se acceda correctamente como panel-usuario, junto con el resto de las secciones de la app. Además, trabajé en los estilos del componente Contacto, mejorando la presentación del formulario y unificando la tipografía y diseño con todo el proyecto.
 
 ●	Tomás Monton:
