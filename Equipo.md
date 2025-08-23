@@ -5,4 +5,3 @@
 | Marini Alan Darel         | AlandMarini      | Desarrollador               |
 | Tomás Monton            | TMonton          | Desarrollador               |
 | Portillo Marcelo Martin | mapolab            | Desarrollador   |
-| Huk Romina Vanesa | Romina Huk         | Desarrollador   |
