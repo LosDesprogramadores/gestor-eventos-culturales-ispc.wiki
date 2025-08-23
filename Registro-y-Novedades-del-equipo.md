@@ -9,6 +9,7 @@ En este sprint avancé con la creación del componente PanelUsuario , donde arm�
 En el desarrollo del sprint 3 mi rol fue crear uno de los componentes compartidos como el footer, agregarle su HTML y su estilo, de esta manera se utilizó el selector del componente en todas las vistas y la página principal. Seguido se me había asignado crear el componente de la página registro nuevo usuario, la estructura HTML y su CSS, sistema de ruteo y las validaciones del formulario. Le asigné etiquetas a las issues de las historias de usuario y mantuve el funcionamiento del kanban pasando los estados de las tareas que se me asignaron. Ayudé con la organización de los entregables, la actualización de los archivos, las novedades y la wiki. Me tocó documentar la retrospective.
 
 ●	Alan Marini:
+
 En este sprint estuve trabajando en el login del gestor de eventos culturales. Armé el formulario y cree el componente de Inicio Sesión, para que los usuarios puedan iniciar sesión con email y contraseña, y agregué validación en tiempo real usando Angular y Reactive Forms, así los campos muestran mensajes de error si están vacíos o no cumplen las reglas (como email inválido o contraseña menor a 8 caracteres).
 
 ●	Julio Martin:
