@@ -1,7 +1,7 @@
 ## NOVEDADES EVIDENCIA 4. Tercer SPRINT.
 
-●	Moreno Juan Ignacio:
 
+●	Moreno Juan Ignacio:
 En este sprint avancé con la creación del componente PanelUsuario , donde armé la vista con su HTML y CSS, integrando fuentes personalizadas . También configuré las rutas en app.routes.ts para que el panel se acceda correctamente como panel-usuario, junto con el resto de las secciones de la app. Además, trabajé en los estilos del componente Contacto, mejorando la presentación del formulario y unificando la tipografía y diseño con todo el proyecto.
 
 ●	Tomás Monton:
@@ -9,15 +9,17 @@ En este sprint avancé con la creación del componente PanelUsuario , donde arm�
 En el desarrollo del sprint 3 mi rol fue crear uno de los componentes compartidos como el footer, agregarle su HTML y su estilo, de esta manera se utilizó el selector del componente en todas las vistas y la página principal. Seguido se me había asignado crear el componente de la página registro nuevo usuario, la estructura HTML y su CSS, sistema de ruteo y las validaciones del formulario. Le asigné etiquetas a las issues de las historias de usuario y mantuve el funcionamiento del kanban pasando los estados de las tareas que se me asignaron. Ayudé con la organización de los entregables, la actualización de los archivos, las novedades y la wiki. Me tocó documentar la retrospective.
 
 ●	Alan Marini:
-
 En este sprint estuve trabajando en el login del gestor de eventos culturales. Armé el formulario y cree el componente de Inicio Sesión, para que los usuarios puedan iniciar sesión con email y contraseña, y agregué validación en tiempo real usando Angular y Reactive Forms, así los campos muestran mensajes de error si están vacíos o no cumplen las reglas (como email inválido o contraseña menor a 8 caracteres).
 
 ●	Julio Martin:
+En el sprint como scrum master me encargue de organizar las ceremonias, empezando por el desarrollo de la plannig para avanzar con el sprint 3 luego dándole lugar a la daily y la retrospective al final del sprint. Me encargué de inicializar el proyecto en angular, la estructuración de carpetas y la organización del ruteo. Me tocó crear el componente home y el componente detalle de evento. Organizamos y realizamos de manera colaborativa los diagramas de clases, modularización y el de flujo de relación modulo-clase, se realizó la modularización del sistema determinando las clases necesarias para el módulo con sus atributos y métodos.
 
-●	Portillo Marcelo Martin:
+●	Portillo Marcelo Martin: 
+
+En este sprint avancé con la creación del componente Quiénes Somos en Angular 20, desarrollando la vista con su HTML y CSS utilizando Bootstrap para mostrar de forma clara la identidad del proyecto. Además, participé en la estructuración y organización de los componentes de la aplicación, manteniendo un orden coherente en el proyecto. También agregue configuración del ruteo del componente, integrando correctamente para que la navegación sea accesible y consistente con el resto del sistema.
 
 ●	Huk Romina Vanesa:
-La integrante Romina Huk (Desarrolladora) no continúa en el proyecto.
+La integrante Romina Huk (Desarrolladora) no continúa en el proyecto
 
 
 
