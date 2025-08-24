@@ -8,7 +8,7 @@
 
 **Sprint 3**
 
-## [Planning]
+## [Planning](https://drive.google.com/file/d/1HmOEV672ENq9d0sUXWMg0STumRvKeNyI/view?usp=sharing)
 
 ## [Daily](https://docs.google.com/document/d/1ZUI7KjKP6c9Bv2BTuT_cmbabO6ovwW2iozB3hJmk90Y/edit?usp=sharing)
 
