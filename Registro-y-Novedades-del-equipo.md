@@ -1,3 +1,28 @@
+
+## NOVEDADES EVIDENCIA 5. Cuarto SPRINT.
+
+●	Moreno Juan Ignacio:
+
+En este sprint trabajé en el DER, la base de datos (DB), el modelo relacional y también en el dinamismo utilizando la db.json. Al principio fue un poco complicado avanzar con algunos puntos, pero gracias al apoyo y acompañamiento del grupo pude ir resolviendo las dificultades y finalmente completar cada una de las tareas planteadas
+
+●	Tomás Monton:
+
+En este sprint del lado del frontend me encargué del dinamismo de la vista de registro nuevo usuario, integrando un servicio para el mismo haciendo el flujo, conectando el componente al servicio y en el servicio haciendo la lógica de envio de los datos a la hora de querer registrar un nuevo usuario, de ahí hace la conexión a la base de datos simulada en un json. Está en desarrollo para el próximo sprint darle una mejor lógica. También me encargué de la documentación necesaria, actualizar la wiki, el readme, las novedades del equipo y los entregables correspondientes de cada materia/modulo. 
+
+●	Alan Marini:
+
+*Inicio de sesión y Deslogueo: Implementé el servicio de autenticación con Inicio de sesión y Deslogueot, guardando la sesión en localStorage. Definí y mapeé los roles (ANON, USER y GESTOR). Integré el formulario de inicio de sesión con Reactive Forms usando las notaciones modernas de Angular (@if).También sumé la opción de “Recordarme”, que guarda y precarga el mail.*Navbar dinámico Hice que el navbar cambie según el rol del usuario: ANON (visitante) → Inicio, Registro/Inicio Sesion, Quiénes Somos, Contacto. USER → Inicio, Panel Usuario, Quiénes Somos, Contacto + Cerrar Sesión. GESTOR → igual que USER pero con el Panel de Gestor adicional. Agregué el botón de Cerrar Sesión, funcional.*Unifique estilos globales aunque sigo trabajando en mejorar el CSS
+
+●	Julio Martin:
+
+Me encargué en este sprint de darle la parte dinámica a la creación del panel de gestor, dónde en el mismo, ingresa las credenciales cumpliendo el rol. Este puede añadir nuevos eventos, llenando los datos que al formulario para agregar el evento. también se puede eliminar el evento agregado saliendo una notificación como ventana preguntándote sobre la confirmación del evento. Se agregó un botón de editar, donde la idea es darle la funcionalidad de remplazar información de un evento ya creado.
+Por otro lado me encargué de realizar la planning, gestionar las ceremonias, y el acompañamiento del equipo de desarrollo en sus tareas, me encargué del Kanban, la creación de tareas y la asignación de la misma.
+
+●	Portillo Marcelo Martin: 
+
+Back * Participación en la creación del Diagrama Entidad–Relación (DER), modelo relacional y generación del script de base de datos.
+Front *En la sección quienes-somos.* Se agrego un servicio que consuma la lista de miembros hospedado en db.json a traves de json-server para que la pagina de la sección sea dinámica.* Se creo una clase ClassMiembro de quienes somos para tener una estructura definida de los atributos a utilizar y el acceso a ellos a traves de los getter para una mejor organización del código.* Se reubicó y optimizó el CSS, corrigiendo estilos y mejorando la mantenibilidad.En la sección Contacto:* Se reemplazaron los estilos del formulario para que tengan la estéticas de los demás forms.* Se agregó lógica de validación para mejorar la experiencia del usuario y asegurar la consistencia de los datos ingresados.
+
 ## NOVEDADES EVIDENCIA 4. Tercer SPRINT.
 
 
