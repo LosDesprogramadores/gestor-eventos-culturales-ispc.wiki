@@ -18,6 +18,6 @@
 
 ## [Planning](https://drive.google.com/file/d/1zt66QIWFgkN1uJdaiOu7LK7b9DSCfv4i/view?usp=sharing)
 
-## [Daily]()
+## [Daily](https://drive.google.com/file/d/12NPEy68TuyqeImQkcoIgfu-25DhTBRAb/view?usp=drive_link)
 
-## [Restrospective](https://drive.google.com/file/d/12NPEy68TuyqeImQkcoIgfu-25DhTBRAb/view?usp=drive_link)
+## [Restrospective](https://drive.google.com/file/d/1cNnpVQTzGbDWDCtUqdxsfqHdb-C4ptSe/view?usp=drive_link)
