@@ -1,5 +1,5 @@
 
-•	Modelos: Conceptual (Diagrama de Entidad Relación). Lógico (Modelo Relacional) y Físico (Definición de tipos de datos):
+•	Modelos: Conceptual (Diagrama de Entidad Relación), Lógico (Modelo Relacional) y Físico (Definición de tipos de datos):
 
 ## [Conceptual DER ](https://drive.google.com/file/d/1szijlBo0AWwXkHiAhmOxzTOEwAxNaByx/view)
 ## [Modelo Lógico y Físico ](https://dbdiagram.io/d/Copy-of-Untitled-Diagram-68e5b27dd2b621e422c0da1c)
