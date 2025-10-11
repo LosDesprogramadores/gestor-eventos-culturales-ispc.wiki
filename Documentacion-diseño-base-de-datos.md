@@ -1,8 +1,9 @@
 
 •	Modelos: Conceptual (Diagrama de Entidad Relación). Lógico (Modelo Relacional) y Físico (Definición de tipos de datos):
 
-## [Modelos Graficos](https://drive.google.com/file/d/1lAJGlig0POHCrWXyZWcbtfObcm3WQURR/view?usp=drive_link)
+## [Conceptual DER ] (https://drive.google.com/file/d/1szijlBo0AWwXkHiAhmOxzTOEwAxNaByx/view)
+## [Modelo Lógico y Físico ](https://dbdiagram.io/d/Copy-of-Untitled-Diagram-68e5b27dd2b621e422c0da1c)
 
 •	Script de creación de la base de datos:
 
-## [Script](https://docs.google.com/document/d/1ZxqxWpzXR787mPvkEUh4hlsEt0446Q3k/edit?usp=drive_link&ouid=106790421448462091687&rtpof=true&sd=true)
+## [Script](https://docs.google.com/document/d/1hDot5DHRsGZlbS10jmoXSN8xebsZMfUAnMn-Byo2Ask/edit?tab=t.0#heading=h.hzxuke4rttnu)
