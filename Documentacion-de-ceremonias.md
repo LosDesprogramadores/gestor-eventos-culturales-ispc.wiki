@@ -28,4 +28,4 @@
 
 ## [Daily]()
 
-## [Restrospective]()
+## [Restrospective](https://drive.google.com/file/d/1DbEceY1qIO_Iu08SObIfKScc928DLuex/view?usp=drive_link)
