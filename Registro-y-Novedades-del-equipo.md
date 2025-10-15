@@ -1,3 +1,43 @@
+## NOVEDADES EVIDENCIA 6. Quinto SPRINT.
+
+●	Moreno Juan Ignacio:
+
+En cuanto a la infraestructura, creé una Base de datos PostgreSQL. Re-hice el Script de la base de datos, corregí la nomenclatura del Modelo Relacional y también me encargué de hacer el DER.
+En la parte de desarrollo, preparé el entorno de desarrollo para el backend con Django, luego implementé los módulos de GEC. Realicé una mejora crucial al crear un enum para el estado de evento.
+Documenté la planning y contribuí en la planificación del sprint. Finalmente, me encargué de hacer notificaciones por medio de emails cuando un usuario se registra a un evento.
+
+
+●	Tomás Monton:
+
+Para este sprint para el backend, trabajé en el armado inicial y en la lógica de datos, preparé el entorno de desarrollo con Django, implementé los módulos de GEC y me encargué de crear los endpoints para Datos. Además, realicé una mejora crucial al convertir Rol en un enum y corregí el formulario de Registro.
+En cuanto a la organización del proyecto, corregí las estructuras de carpetas y creé la rama release, lo que nos da mayor orden.
+Finalmente, dediqué tiempo a la documentación y ceremonias: documenté la daily y la retrospectiva, actualicé el README y las novedades en la wiki. También participé en la planificación. Por último, preparé los entregables para el cierre del sprint.
+
+
+●	Alan Marini:
+
+Este Sprint 5 me concentré principalmente en sentar las bases de la aplicación.
+Aseguré el arranque del proyecto preparando todo el entorno de desarrollo con Django y luego implementé los módulos de GEC, que son esenciales para la gestión de componentes y eventos.
+Se implemento el password hasheado, garantizando que las credenciales de los usuarios estén protegidas.
+También me encargué de la experiencia del usuario al crear los filtros para los eventos, lo que facilitará mucho la navegación y búsqueda dentro de la plataforma.
+Finalmente, trabajé en la creación del versionado con TAG.
+
+
+●	Julio Martin:
+
+Me centré en varias mejoras clave del frontend: por un lado, logré refactorizar el CSS, Por otro lado, solucioné un detalle visual importante al corregir el problema del Footer.
+En cuanto a la lógica de la aplicación, trabajé en la funcionalidad de registro: actualicé el servicio de inscripción y creé los endpoints necesarios para la inscripción.
+Además de estas tareas de desarrollo y mejoras, participé en la planificación para definir los objetivos del sprint y el desarrollo de las issues para cada integrante. Mi rol en el frontend me permitió darle un flujo de trabajo al proyecto para dirigirlo a lo importante para este sprint y no perder tiempo en cosas extras.
+
+
+●	Portillo Marcelo Martin: 
+
+Comencé asegurando el backend creé una Base de datos PostgreSQL en Render y luego el proyecto para GEC también en Render. Esto nos permitió arrancar el desarrollo del backend: preparé el entorno de desarrollo con Django e implementé los módulos de GEC.
+
+Mi foco principal estuvo en la lógica de datos y la comunicación para que el backend estuviera listo para que mis compañeros avances con el desarrollo del mismo, creé los endpoints para usuario y también los endpoints para evento. Además, realicé una mejora fundamental al crear la categoría de evento como ENUM.
+
+En cuanto a la estructura y organización, corregí la nomenclatura del Modelo Relacional, corregí las estructuras de carpetas del proyecto. Por último, participé en la planificación del sprint.
+
 
 ## NOVEDADES EVIDENCIA 5. Cuarto SPRINT.
 
