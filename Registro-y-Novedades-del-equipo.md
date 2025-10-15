@@ -2,7 +2,7 @@
 
 ●	Moreno Juan Ignacio:
 
-En cuanto a la infraestructura, creé una Base de datos PostgreSQL. Re-hice el Script de la base de datos, corregí la nomenclatura del Modelo Relacional y también me encargué de hacer el DER.
+En cuanto a la infraestructura, Re-hice el Script de la base de datos PostgreSQL, corregí la nomenclatura del Modelo Relacional y también me encargué de hacer el DER.
 En la parte de desarrollo, preparé el entorno de desarrollo para el backend con Django, luego implementé los módulos de GEC. Realicé una mejora crucial al crear un enum para el estado de evento.
 Documenté la planning y contribuí en la planificación del sprint. Finalmente, me encargué de hacer notificaciones por medio de emails cuando un usuario se registra a un evento.
 
