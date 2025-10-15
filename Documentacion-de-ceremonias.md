@@ -26,6 +26,6 @@
 
 ## [Planning](https://docs.google.com/document/d/1pgr6u9jBF93-ssmKm4g0ajCvVbjTZOgx1zcFF2p1-o8/edit?tab=t.0#heading=h.3a0yvg639pxs)
 
-## [Daily]()
+## [Daily](https://drive.google.com/file/d/1p1qP0CKMjOy9e-QUDqA-kAT8pDYaA0C6/view?usp=drive_link)
 
 ## [Restrospective](https://drive.google.com/file/d/1DbEceY1qIO_Iu08SObIfKScc928DLuex/view?usp=drive_link)
