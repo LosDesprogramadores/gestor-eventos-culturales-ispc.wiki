@@ -9,3 +9,5 @@
 •	Script de creación de la base de datos:
 
 ## [Script](https://docs.google.com/document/d/1hDot5DHRsGZlbS10jmoXSN8xebsZMfUAnMn-Byo2Ask/edit?tab=t.0#heading=h.hzxuke4rttnu)
+
+## [Definición del Flujo Funcional y Modelado](https://docs.google.com/document/d/1AaniqkMGWl5MXLKnwvVIagIO0wGlAcZB/edit?usp=sharing&ouid=105559546782215433039&rtpof=true&sd=true)
